@@ -2,7 +2,7 @@
 
 http://gtk-rs.org/
 
-https://www.vandenoever.info/blog/2017/09/04/rust_qt_binding_generator.html(https://phabricator.kde.org/source/rust-qt-binding-generator/)
+https://www.vandenoever.info/blog/2017/09/04/rust_qt_binding_generator.html (https://phabricator.kde.org/source/rust-qt-binding-generator/)
 
 https://github.com/PistonDevelopers/conrod
 
