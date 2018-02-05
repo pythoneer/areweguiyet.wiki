@@ -41,3 +41,19 @@ https://github.com/sciter-sdk/rust-sciter
 [sync with https://github.com/rust-unofficial/awesome-rust#gui]
 
 [sync with https://github.com/ErichDonGubler/not-yet-awesome-rust/issues/14 & https://github.com/ErichDonGubler/not-yet-awesome-rust/issues/15]
+
+[investigate]
+
+https://www.reddit.com/r/rust/comments/79v994/rsx_a_gui_system_based_on_jsx/
+
+https://www.reddit.com/r/rust/comments/7gg7lm/what_is_currently_the_best_options_for_gui/
+
+https://www.reddit.com/r/rust/comments/6qr11b/are_we_crossplatform_native_gui_yet/
+
+https://www.reddit.com/r/rust/comments/6mtwup/ox_ui_gui_library_feedback_request/
+
+https://www.reddit.com/r/rust/comments/6psav3/rust_library_for_declarative_nonnative_guis/
+
+https://www.reddit.com/r/rust/comments/6flge4/i_need_to_gui_framework/
+
+https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
