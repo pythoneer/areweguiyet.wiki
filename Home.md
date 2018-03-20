@@ -66,4 +66,4 @@ https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
 
 [chat]
 
-https://gitter.im/rust-gui-wg/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link
+https://gitter.im/rust-gui-wg/Lobby
