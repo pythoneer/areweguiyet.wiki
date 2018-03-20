@@ -42,6 +42,10 @@ https://github.com/sciter-sdk/rust-sciter
 
 [sync with https://github.com/ErichDonGubler/not-yet-awesome-rust/issues/14 & https://github.com/ErichDonGubler/not-yet-awesome-rust/issues/15]
 
+https://github.com/victorporof/rsx
+
+https://github.com/victorporof/rsx-primitives
+
 [investigate]
 
 https://www.reddit.com/r/rust/comments/79v994/rsx_a_gui_system_based_on_jsx/
@@ -61,4 +65,5 @@ https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
 
 
 [chat]
+
 https://gitter.im/rust-gui-wg/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link
