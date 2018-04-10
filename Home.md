@@ -62,6 +62,7 @@ https://www.reddit.com/r/rust/comments/6flge4/i_need_to_gui_framework/
 
 https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
 
+https://internals.rust-lang.org/t/thoughts-on-rust-guis/6894
 
 
 [chat]
