@@ -48,6 +48,8 @@ https://github.com/victorporof/rsx-primitives
 
 https://github.com/emoon/Rute
 
+https://github.com/woboq/qmetaobject-rs (blog_post: https://woboq.com/blog/qmetaobject-from-rust.html) (reddit: https://www.reddit.com/r/rust/comments/8phca8/integrating_qml_and_rust_creating_a_qmetaobject/ )
+
 [investigate]
 
 https://www.reddit.com/r/rust/comments/79v994/rsx_a_gui_system_based_on_jsx/
