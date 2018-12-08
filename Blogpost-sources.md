@@ -16,6 +16,7 @@ https://www.reddit.com/r/rust/comments/a3q7h4/a_call_for_rust_2019_roadmap_blog_
 > I would personally love to see a better desktop GUI story. While I haven't kept up with the current state of the libraries, my impression is that they are still immature or unidiomatic, which is usually a result of most popular GUI toolkits having an OOP design that doesn't mesh well with rusts design philosophy.
 
 ## randomly asked support for gui or help to find gui crates
+
 https://www.reddit.com/r/rust/comments/a0hijk/does_rust_have_a_working_gui_library_group/
 >  I wonder if rust needs a group where some GUI experts and a few PL researchers can come together and decide how to make a Libra which is idiomatic rust and yet does only the bare minimum in the cross platform sense. Taking inspiration from how xamarin, silver (elements), sublime, gtk, qt etc do it.
 
@@ -42,11 +43,23 @@ https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
 Hey Rustaceans,
 I was wondering, what is the current milieu around GUI libraries? What is the standard for composing GUI applications, and what tools/crates should I be looking for?
 
+https://www.reddit.com/r/rust/comments/9uz3qn/what_is_the_best_way_to_structure_a_gtk_rust/
+> What is the best way to structure a GTK Rust application (using gtk-rs) so that GTK elements can be accessed from other functions?
+
+https://www.reddit.com/r/rust/comments/967c5d/ultralight_possible_gui_option/
+> Ultralight - Possible GUI option?
+I just found this Ultralight framework that seems to provide a lighter weight alternative to chromium embeddings.
+
 ### internals discussion 
 https://internals.rust-lang.org/t/thoughts-on-rust-guis/
+
+## general blogposts
+Raph Levien https://raphlinus.github.io/personal/2018/05/08/ecs-ui.html
 
 ## experiments
 https://github.com/victorporof/rsx-demo
     
 https://github.com/jaroslaw-weber/rust-ox-ui    
 https://www.reddit.com/r/rust/comments/6mtwup/ox_ui_gui_library_feedback_request/
+
+https://www.reddit.com/r/rust/comments/7rwf5k/start_rust2018_by_making_your_first_rust_desktop/
