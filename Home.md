@@ -77,3 +77,6 @@ https://internals.rust-lang.org/t/thoughts-on-rust-guis/6894
 [chat]
 
 https://gitter.im/rust-gui-wg/Lobby
+
+[web]
+https://github.com/flosse/rust-web-framework-comparison#frontend-frameworks-wasm
