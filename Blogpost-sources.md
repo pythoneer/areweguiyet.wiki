@@ -12,6 +12,11 @@ Jonathan Turner https://www.jonathanturner.org/2018/12/the-fallow-year.html
 Amethyst https://www.amethyst.rs/blog/release-0-10/
 > The editor team is building editor prototypes to evaluate different application frameworks. There is currently an Electron prototype; Azul and orbtk are being looked at as potential alternatives.
 
+Raph Levien https://raphlinus.github.io/rust/2018/12/16/rust-2019.html
+>Graphical user interfaces are a particular weak point for Rust right now, and I see the topic pop up quite a bit in Rust 2019 posts.
+>There are lots of other cool GUI projects out there too. I personally feel Azul is one of the most promising, as I think WebRender is a good basis for building GUI. But there are things to be learned from Conrod, ggez, as well as wrappers for toolkits in other languages.
+It’s not surprising that much of the activity on GUI in Rust has a focus on games, and I think that’s a good thing.
+
 ## current reddit posts
 https://www.reddit.com/r/rust/comments/a3q7h4/a_call_for_rust_2019_roadmap_blog_posts_is_here/eb8zamk
 > I guess a cross-platform native GUI library with also WebAssembly in mind, would be a good focus. And by cross-platform I mean like PC+embedded+web+mobile cross-platform :)
