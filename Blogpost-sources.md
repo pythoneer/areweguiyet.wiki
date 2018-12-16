@@ -1,3 +1,7 @@
+## Nr.8 in the Survey 
+https://blog.rust-lang.org/2018/11/27/Rust-survey-2018.html#challenges
+> New this year is the rising need to support GUI development, showing that Rust continues to grow not only on the server, but that people are feeling the need to stretch into application development.
+
 ## already made blogposts that mention GUI
 Andre “llogiq” Bogus https://llogiq.github.io/2018/12/08/rust.html
 > a workable cross-platform GUI library that abstracts over the smallest, most thrifty platform libraries (sort of like a reduced FLTK, but with the components written in and for Rust and backends for Windows, MacOS, X11, Wayland, Android, iOS, perhaps WASM?)
