@@ -72,7 +72,8 @@ https://www.reddit.com/r/rust/comments/8luhia/rust_bay_area_gui_in_rust_and_chal
 
 https://internals.rust-lang.org/t/thoughts-on-rust-guis/6894
 
-
+[render backends]
+https://www.reddit.com/r/rust/comments/ackrl7/followups_on_2d_graphics_proposal/
 
 [chat]
 
