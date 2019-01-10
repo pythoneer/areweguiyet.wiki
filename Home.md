@@ -71,6 +71,7 @@ https://www.reddit.com/r/rust/comments/6thjci/gui_crates_and_options/
 https://www.reddit.com/r/rust/comments/8luhia/rust_bay_area_gui_in_rust_and_chalk/ ( https://www.meetup.com/Rust-Bay-Area/events/251073767/ )
 
 https://internals.rust-lang.org/t/thoughts-on-rust-guis/6894
+https://users.rust-lang.org/t/current-state-of-gui-development-in-rust
 
 [render backends]
 https://www.reddit.com/r/rust/comments/ackrl7/followups_on_2d_graphics_proposal/
