@@ -54,6 +54,8 @@ https://github.com/woboq/qmetaobject-rs (blog_post: https://woboq.com/blog/qmeta
 
 https://gitlab.com/dhardy/kas
 
+https://github.com/KenSuenobu/rust-pushrod
+
 [investigate]
 
 https://www.reddit.com/r/rust/comments/79v994/rsx_a_gui_system_based_on_jsx/
