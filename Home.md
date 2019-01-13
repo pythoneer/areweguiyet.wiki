@@ -56,6 +56,8 @@ https://gitlab.com/dhardy/kas
 
 https://github.com/KenSuenobu/rust-pushrod
 
+https://github.com/Thinkofname/fungui
+
 [investigate]
 
 https://www.reddit.com/r/rust/comments/79v994/rsx_a_gui_system_based_on_jsx/
