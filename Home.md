@@ -88,3 +88,5 @@ https://gitter.im/rust-gui-wg/Lobby
 
 [web]
 https://github.com/flosse/rust-web-framework-comparison#frontend-frameworks-wasm
+
+https://github.com/KenSuenobu/rust-pushrod/
