@@ -96,3 +96,8 @@ https://github.com/KenSuenobu/rust-pushrod/
 https://gitlab.com/DavidLyhedDanielsson/ruey
 
 https://www.reddit.com/r/rust/comments/c1b60w/introducing_ruey_a_gui_library_written_in_rust/  <-- more inside by raph
+
+
+new
+
+https://www.reddit.com/r/rust/comments/cubg8e/rust_gui_ecosystem_overview_qt_electron_gtk/
