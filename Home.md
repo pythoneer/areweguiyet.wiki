@@ -105,3 +105,5 @@ https://www.reddit.com/r/rust/comments/cubg8e/rust_gui_ecosystem_overview_qt_ele
 https://www.reddit.com/r/rust/comments/czlnsu/announcing_neutrino_020_a_mvc_gui_framework_for/
 
 https://www.reddit.com/r/rust/comments/czzjnv/iced_a_rendereragnostic_gui_library_focused_on/
+
+https://www.reddit.com/r/rust/comments/d1qcek/we_want_smaller_faster_more_secure_native_apps/
